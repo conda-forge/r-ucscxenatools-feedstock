@@ -3,7 +3,7 @@
 
 package:
   name: r-ucscxenatools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6d2621935eaa0e6433daf985d5c8e1024a8e0d8d86697e4a30f9a3bbd7b224a8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
